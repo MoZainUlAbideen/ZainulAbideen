@@ -25,6 +25,7 @@
 html { scroll-behavior: smooth; scroll-padding-top: 88px; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0; background: var(--paper); color: var(--ink);
+  background-image: repeating-linear-gradient(45deg, transparent, transparent 9px, rgba(21,19,19,.065) 9px, rgba(21,19,19,.065) 11px);
   font: 400 17px/1.6 var(--sans); letter-spacing: -.003em;
   -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
   overflow-x: hidden;
