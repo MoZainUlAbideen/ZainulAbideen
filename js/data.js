@@ -116,6 +116,20 @@ export const PROJECTS = [
     pipeline: ['Job listing', 'Embeddings + FAISS', 'Fit score & gaps', 'Tailored resume'],
     tint: 'stone',
   },
+  {
+    name: 'Arena',
+    kind: 'Video game',
+    tagline: 'A Rocket League arena, driven by my desk toy.',
+    about: 'Wanted to put Opus to work, so I asked it to build me a Rocket League-style video game. It made me this cracker of a thing anyway: my purple desk-toy Mini 4WD rebuilt in 3D, a glass-domed stadium, a red bot that takes 90 second matches far too seriously, and, somewhere between the goals, my actual work behind glowing podiums.',
+    points: [
+      'A glass-domed stadium with a working pitch, goals and a live scoreboard.',
+      'My purple desk-toy Mini 4WD rebuilt in 3D as the car you drive.',
+      'A red bot that takes 90 second matches far too seriously.',
+    ],
+    tech: ['JavaScript', 'Three.js'],
+    live: 'https://m-zain-ul-abideen-portfolio.vercel.app/',
+    shot: 'assets/projects/arena.jpg', tint: 'ember',
+  },
 ];
 
 export const EXPERIENCE = [
