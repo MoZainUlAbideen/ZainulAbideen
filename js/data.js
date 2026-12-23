@@ -175,10 +175,10 @@ export const EXPERIENCE = [
 
 // From the current resume's Technical Skills
 export const STACK = [
-  ['LLM & Retrieval', ['RAG', 'Agentic workflows', 'Hybrid search (BM25, RRF)', 'Embeddings', 'Rerankers', 'Evals (Recall@k, MRR, LLM-as-judge)', 'Gemini', 'Groq', 'Langfuse'], ['Earshot', 'EdgarIQ', 'Rehnuma', 'Parity']],
-  ['ML & Vision', ['PyTorch', 'Scikit-learn', 'Image classification', 'Segmentation', 'CLIP', 'ONNX Runtime', 'Selective prediction', 'Whisper'], ['Dehqan', 'Earshot', 'RISETech']],
-  ['Backend & Data', ['Python', 'FastAPI', 'PostgreSQL', 'pgvector', 'REST APIs', 'SQLAlchemy', 'Playwright', 'Next.js'], ['Earshot', 'Parity', 'Rehnuma', 'Job Assistant']],
-  ['MLOps & Cloud', ['Docker', 'GitHub Actions', 'CI/CD with eval gates', 'pytest', 'Git', 'Render', 'Vercel', 'Azure', 'GCP'], ['Rehnuma', 'Earshot', 'SPS']],
+  ['LLM & Retrieval', ['RAG', 'Agentic workflows', 'Hybrid search (BM25, RRF)', 'Embeddings', 'Rerankers', 'Evals (Recall@k, MRR, LLM-as-judge)', 'Gemini', 'Groq', 'Langfuse', 'LLMs', 'VLMs', 'Hugging Face Transformers'], ['Earshot', 'EdgarIQ', 'Rehnuma', 'Parity', 'XABTA']],
+  ['ML & Vision', ['PyTorch', 'Scikit-learn', 'Image classification', 'Segmentation', 'CLIP', 'ONNX Runtime', 'Selective prediction', 'Whisper', 'Computer Vision', 'OCR', 'Document AI', 'CUDA', 'NVIDIA GPUs', 'Jetson Nano', 'Raspberry Pi Camera Module'], ['Dehqan', 'Earshot', 'RISETech', 'XABTA']],
+  ['Backend & Data', ['Python', 'FastAPI', 'PostgreSQL', 'pgvector', 'REST APIs', 'SQLAlchemy', 'Playwright', 'Next.js'], ['Earshot', 'Parity', 'Rehnuma', 'Job Assistant', 'XABTA']],
+  ['MLOps & Cloud', ['Docker', 'GitHub Actions', 'CI/CD with eval gates', 'pytest', 'Git', 'Render', 'Vercel', 'Azure', 'GCP', 'vLLM', 'NVIDIA Triton', 'AWS S3', 'AWS SQS', 'AWS ECR', 'GCS', 'Linux', 'MLOps'], ['Rehnuma', 'Earshot', 'SPS', 'XABTA']],
 ];
 
 // "How I build": each rule names the project where you can see it in the code
