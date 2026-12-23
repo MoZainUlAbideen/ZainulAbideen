@@ -545,12 +545,13 @@ const host = (url) => url.replace(/^https?:\/\//, '').replace(/\/$/, '');
 // ───────── experience, stack, certifications ─────────
 $('#timeline').append(...EXPERIENCE.map((x) => h('li', { class: 'tl reveal' },
   h('div', { class: 'tl__side' },
-    x.logo ? h('img', { class: 'tl__logo', src: x.logo, alt: `${x.org} logo`, width: 56, height: 56, loading: 'lazy' }) : null,
+    x.logo ? h('img', { class: 'tl__logo' + (x.wide ? ' tl__logo--wide' : ''), src: x.logo, alt: `${x.org} logo`, width: 56, height: 56, loading: 'lazy' }) : null,
     h('p', { class: 'tl__when' }, x.when)),
   h('div', {},
     h('h3', { class: 'tl__role' }, x.role),
     h('p', { class: 'tl__org' }, x.href ? h('a', { href: x.href, ...ext }, x.org) : x.org, ` · ${x.where}`),
     h('ul', {}, x.points.map((t) => h('li', {}, t))),
+    x.tech ? h('p', { class: 'tl__tech' }, h('span', {}, 'Technologies'), x.tech.join(' · ')) : null,
   ),
 )));
 $('#skills').append(...STACK.map(([g, list, used]) => h('div', { class: 'skill reveal' },

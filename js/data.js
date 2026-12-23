@@ -134,6 +134,16 @@ export const PROJECTS = [
 
 export const EXPERIENCE = [
   {
+    role: 'Computer Vision Engineer', org: 'XABTA', logo: 'assets/logos/xabta.png', wide: true, where: 'Full-time · Islāmābād, Pakistan · On-site', when: 'Nov 2026 – Present',
+    points: [
+      'Built and maintained dataset curation, validation, and quality-assurance workflows for AI Integration in CCTV and Security Automation tasks.',
+      'Worked on production-grade intelligent processing systems involving OCR for document layout analysis, computer vision, and Vision-Language Models for Visuals analysis.',
+      'Conducted model evaluation, benchmarking, fine-tuning, and experimentation to identify suitable models for production use.',
+      'Developed AI services and inference APIs using Python and FastAPI, with a focus on modular and production-ready architectures.',
+    ],
+    tech: ['Python', 'PyTorch', 'Hugging Face Transformers', 'FastAPI', 'Docker', 'vLLM', 'NVIDIA Triton', 'CUDA', 'AWS S3', 'AWS SQS', 'AWS ECR', 'GCS', 'Git', 'Linux', 'Computer Vision', 'OCR', 'Document AI', 'LLMs', 'VLMs', 'MLOps'],
+  },
+  {
     role: 'Machine Learning Engineer Intern', org: 'RISETech', logo: 'assets/logos/risetech.png', where: 'Islamabad, Pakistan', when: 'Jun – Aug 2025',
     points: [
       'Led feature extraction for a multi-sensor (vibration, magnetic, acoustic) vehicle classifier sorting passing traffic into LTV, HTV and no vehicle.',
